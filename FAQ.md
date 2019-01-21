@@ -21,7 +21,7 @@ keras版本较高，需降级（当前为2.1.1）
 
  2）、重新生成anaconda 虚拟环境，指定python版本为3.5
 
- 3)、重新安装tensorflow,keras(2.1.1),ipython,jupyter,pandas,matlabplot等依赖包
+ 3)、重新安装tensorflow,keras(2.1.1),ipython,jupyter,pandas,matlabplot,pillow等依赖包
 
  4）、重启jupyter notebook，并将kernel切换到新建的envs
 
